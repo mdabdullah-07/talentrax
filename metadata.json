@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Comply",
+  "description": "Automated HR and workforce compliance platform with real-time document verification, Risk Shield workflows, and live HRMS data sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
